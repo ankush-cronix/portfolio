@@ -1,0 +1,760 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sora", sans-serif;
+}
+a{
+    text-decoration: none;
+     color: var(--white);
+}
+ul li
+{
+    list-style: none;
+}
+:root
+{
+    --black: #000;
+    --white:#fff;
+    --gray:#71717A;
+}
+header
+{
+    padding: 10px 80px;
+    position: fixed;
+    width: 100%;
+    z-index: 10000;
+    background-color:var(--black);
+}
+.container
+{
+    max-width: 1280px;
+    margin-inline: auto;
+     padding-inline: 32px;
+ 
+}
+.logo-flex
+{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border: 2px solid black;
+}
+.logo-flex .logo
+{
+    display: flex;
+    font-weight: 700;
+    line-height: 24px;
+    align-items: center;
+}
+
+.logo em::first-letter
+{
+    font-size: 3rem;
+}
+.logo em
+{
+    color: var(--white);
+}
+
+.navbar
+{ 
+    display: flex;
+    font-weight: 600;
+    line-height: 24px;
+    gap: 32px;
+      color: var(--white);
+   
+}
+.logo h3
+{
+    color:var(--white);
+}
+.btn
+{
+    padding: 16px 20px;
+    color: var(--black);
+    background-color: var(--white);
+}
+/* home */
+.same-sec
+{
+    padding: 60px 80px;
+
+}
+.home>.flex-home
+{
+    display: flex;
+    align-items: center;
+    top: 10vh;
+     position: relative; 
+}
+.home>.flex-home .home-txt
+{
+    padding: 20px 0px;
+    flex-basis: 50%; 
+}
+
+.home-img img
+{
+    width: 100%;
+}
+.home>.flex-home .home-txt h1
+{
+    font-size: 48px;
+    font-style: normal;
+    line-height: 60px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+span
+{
+    -webkit-text-stroke: 1px var(--black);
+    font-weight:400;
+    color: transparent;
+}
+.home>.flex-home .home-txt p
+{
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--gray);
+}
+.home .icon
+{
+    position: absolute;
+    top: 468px;
+    left: 30px;
+    display: flex;
+   
+  gap: 32px;
+}
+.home .icon a
+{ color: var(--black);
+
+}
+.home .icon .bx
+{
+    padding: 4px;
+    border: 1px solid var(--black);
+}
+.home .icon .bx:hover,.active
+{
+   color:var(--white);
+   background-color: var(--black);
+}
+/* skills */
+.container h2
+{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 400;
+}
+.flex-skills
+{
+    margin-top: 6vh;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+}
+.flex-txt{
+    outline: 1px solid var(--black);
+    padding: 24px;
+    text-align: center;
+    height: 186px;
+    width: 186px;
+}
+.flex-txt:hover,.ACTIVE
+{
+    background-color:var(--black);
+    color: var(--white);
+}
+.flex-txt .bx
+{
+    font-size: 56px;
+    margin-bottom: 32px;
+}
+.flex-txt h3
+{
+    font-size: 20px;
+    font-weight: normal;
+}
+/* experience */
+.experience
+{
+    background-color: var(--black);
+    color: var(--white);
+    padding: 60px 80px;
+}
+.exp
+{
+    padding: 40px 24px;
+}
+.exper-flex{
+    /* padding: 30px 24px; */
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.exper-text
+{
+    outline: 1px solid var(--gray);
+    padding: 30px 24px;
+    border-radius: 10px;
+}
+.min-exper , .exper-text:hover
+{
+    background-color: #27272A;
+    border: none;
+    outline: none;
+}
+.exper-txt1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    vertical-align: middle;
+    margin-bottom: 28px;
+}
+.exper-text p
+{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+/* aboutme */
+#Aboutme
+{
+
+   padding-bottom: 170px;
+}
+.aboutme
+{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: start;
+
+}
+/* project */
+.project-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    margin-top: 5vh;
+}
+.project-txt .no
+{
+font-size: 48px;
+margin-bottom: 28px;
+}
+ .project-img .project-txt h5
+{
+    font-size: 32px;
+   margin-bottom: 28px;
+}
+ .project-img .project-txt p 
+ {
+    font-size: 16px;
+    color: var(--gray);
+  margin-bottom: 28px;
+ }
+ .reverse
+ {
+    flex-direction: row-reverse;
+ }
+  .project-img .project-txt .bx
+  {
+    font-size: 20px;
+  }
+  /* testimonial */
+.testmonial-txt
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 40px 24px;
+}
+.testmonial-txt  .testi-box
+{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+   background-color:var(--white);
+   color: var(--black);
+   border-radius: 20px;
+ box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+ transition: 0.3s;
+}
+.testmonial-txt .testi-box:hover
+{
+    color: var(--white);
+    background-color: var(--black);
+    transition: 0.3s;
+}
+#testi-active
+{
+   color:var(--white);
+    background-color:var(--black);  
+}
+/* form */
+.formd
+{
+    padding: 60px 80px;
+    padding-bottom: 0;
+}
+.container form
+{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+   
+}
+.forms
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+.container form input
+{
+    padding: 10px;
+    margin-bottom: 25px;
+    border: 3px solid rgba(0, 0, 0, 0.46);
+    padding-inline: 24px;
+}
+.container form textarea
+{
+    height: 100px;
+   border: 3px solid rgba(0, 0, 0, 0.46);
+     padding-inline: 24px;
+}
+.form-txt
+{
+  flex-basis: 50%;
+
+}
+.form-txt h1
+{
+      font-size: 48px;
+    font-weight: 800;
+    font-weight: normal;
+}
+.form-txt p
+{
+    color: var(--gray);
+    margin: 20px 0px;
+}
+.form-txt small
+{
+    font-size: 18px;
+    font-weight: 600;
+}
+form .icon .bx
+{
+     margin-right: 24px;
+    padding: 4px;
+    border: 1px solid var(--black);
+    color: var(--black);
+}
+form .icon .bx:hover
+{
+    background-color: var(--black);
+    color: var(--white);
+}
+footer
+{
+    background-color: var(--black);
+    padding: 24px 80px;
+    color: var(--white);
+}
+.foot-logo 
+{
+   display: flex;
+   justify-content: space-between;
+}
+.foot-logo h5
+{
+    font-size: 20px;
+}
+.foot-logo h5
+{
+    font-size: 16px;
+}
+.footer-flex
+{
+    padding-inline: 32px;
+}
+form .btn
+{
+        padding: 16px 20px;
+    color: var(--black);
+    background-color: var(--white);
+}
+  form div .btn{
+      
+        background-color: var(--black);
+        color: var(--white);
+    }
+@media screen and (max-width:576px)
+{
+     .navbar 
+   {   
+    position: absolute;
+    top: -570px;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #f0f0f0;
+    transition: top 0.5s ease;
+   }
+
+.navbar.active
+   {
+    top: 9vh;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.908);
+   }
+
+   .bx-menu
+   {
+    font-size: 2rem;
+    display: block !important;
+    color: #fff;
+    order: 2;
+   }
+     header .container
+    {
+        padding-inline: 0;
+    }
+    header .logo
+    {
+        order: 3;
+        font-size: 8px;
+     border-bottom: 2px solid white;
+    }
+    .logo-flex
+    {
+       justify-content:space-between;
+   
+    }
+     header
+     {
+        padding-inline: 0px;
+     }
+     .btn
+     {
+        padding: 10px;
+        font-size: 10px;
+        order: 1;
+     }
+    .same-sec
+    {
+      padding:40px 10px;
+    }
+     .home>.flex-home
+     {
+        padding: 40px 0px;
+        flex-direction: column;
+        text-align: center;
+     
+     }
+     .home>.flex-home .home-txt
+     {
+        order: 2;
+     }
+     .home-img img
+     {
+        order: 1;
+       margin-left: -50px;
+       height: 300px;
+     }
+     .home .icon
+     {
+        top: 680px;
+        left: 45px;
+     }
+     .home>.flex-home .home-txt h1
+     {
+        font-size: 28px;
+        line-height: 40px;
+        margin-bottom: 1rem;
+     }
+      .home .icon .bx
+      {
+        padding: 12px;
+      }
+
+     .flex-skills
+     {
+        grid-template-columns: repeat(2,1fr);
+        text-align: center;
+       /* border: 2px solid red; */
+    /* overflow: hidden; */
+        padding: 0;
+        margin-left: -10px;
+          gap: 40px;
+     }
+     .flex-txt
+     {
+        height: 160px;
+        width:160px;
+        margin-left:-18px;
+     }
+     .skills h2
+     {
+      margin-top: 6vh;
+     }
+    .exper-flex
+    {
+        width: 100%;
+    }
+    .exp
+    {
+      padding: 0;
+    }
+    .experience
+    {
+      padding: 10px 20px ;
+   
+    }
+    .experience h2
+    {
+        font-size: 30px;
+        margin: 2rem 0px 4rem;
+    }
+    .exper-txt1{
+        flex-direction: column;
+        gap: 40px;
+        justify-content: start;
+        align-items: start;
+    }
+    .exper-txt1 h5
+    {
+        font-size: 18px;
+        /* border: 2px solid red; */
+         font-weight: 100;
+         text-align: start;
+         line-height: 30px;
+    }
+     .exper-txt1 h5 .bx-google,.bx-youtube,.bx-apple
+     {
+        margin-right: 30px;
+     }
+     .exper-text p
+     {
+      line-height: 30px;
+     }
+     .aboutme img
+     {
+        width: 100%;
+     }
+    .aboutme p
+    {
+        text-align: start;
+    }
+    .project-img
+    {
+    flex-direction: column;
+    padding: 0;
+    }
+    .project-img img
+    {
+        width: 100%;
+        text-align: center;
+    }
+    .reverse img
+    {
+        margin-right: 30px;
+    }
+    .pro
+    {
+        padding: 0;
+    }
+    #testimonial .container
+    {
+        padding-inline: 0;
+    }
+    .testmonial-txt
+    {
+        flex-direction: column;
+        padding-inline: 0px;
+    }
+    #testimonial h2
+        {
+        margin-top: 0;
+        font-size: 35px;
+       font-weight: 500;
+        }
+    .forms
+    {
+        padding: 0;
+        flex-direction: column;
+        width: 100%;
+        display: inline-block;
+    }
+    .form-txt
+    {
+        margin-top: 3vh;
+     
+    }
+    form div .btn
+    {
+       background-color: var(--black);
+       color: var(--white);
+       margin-right: auto;
+       margin-bottom: 1rem;
+    }
+     form div
+     {
+          flex-direction: column;
+          align-items: start;
+          justify-content: start;
+     }
+     form div .icon
+     {
+        order: 2;
+        margin-right: auto;
+     }
+    .formd
+    {
+        padding-inline: 0;
+    }
+    .container form input
+   {
+    width: 100%;
+   }    
+     footer  
+   {
+    padding-inline: 0px;
+   }  
+    .flex-txt
+   {
+    margin-left: -23px;
+    gap: 40px;
+   }
+} 
+@media screen and (min-width:600px) and (max-width:1200px)
+{
+
+    .home>.flex-home .home-txt
+    {
+    order: 2;
+    flex-basis: 100%;
+    }
+    .home>.flex-home
+    {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .home-img img
+    {
+
+text-align: center;
+    }
+    .home .icon
+    {
+    /* top:750px; */
+
+    top: 790px;
+    }
+    .home .container
+    {
+        padding-inline: 0px;
+    }
+    .flex-skills
+{
+    margin-top: 6vh;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.project-img
+{
+    flex-direction: column;
+}
+.testmonial-txt
+{
+    flex-direction: column;
+}
+/* form */
+.formd
+{
+    padding: 60px 0px;
+    padding-bottom: 0;
+}
+.container form
+{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+   
+}
+.forms
+{
+    gap: 70px;
+    flex-direction: column;
+}
+
+.container form input
+{
+    padding: 10px;
+    margin-bottom: 25px;
+    border: 3px solid rgba(0, 0, 0, 0.46);
+    padding-inline: 24px;
+}
+.container form textarea
+{
+    height: 100px;
+   border: 3px solid rgba(0, 0, 0, 0.46);
+     padding-inline: 24px;
+}
+.form-txt
+{
+  flex-basis: 50%;
+
+}
+   form div .btn
+    {
+    margin-right: 20px;
+    }
+    header
+{
+    padding: 20px 0px;
+    position: fixed;
+    z-index: 10000;
+    background-color:var(--black);
+}
+.btn
+{
+    padding: 5px;
+    color: var(--black);
+    background-color: var(--white);
+}
+.logo-flex
+{
+    gap: 5px;
+}
+.home-img img
+{
+    margin-left: -100px;
+}
+}
